@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4fdf4;
+            color: #2d2d2d;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #ffffff;
+            border-bottom: 2px solid #e0f2e9;
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            font-size: 24px;
+            color: #2e7d32 !important;
+        }
+
+        .nav-link {
+            color: #2d2d2d !important;
+            font-weight: 500;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover {
+            color: #2e7d32 !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: url('https://images.unsplash.com/photo-1589881133828-e4a1d99bdc61') no-repeat center center/cover;
+            color: white;
+            padding: 100px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-section::after {
+            content: '';
+            background: rgba(0, 100, 0, 0.6);
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+
+        .hero-section .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-section h1 {
+            font-size: 48px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero-section p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Real-Time Cards */
+        .realtime-section {
+            padding: 60px 20px;
+            background-color: #ffffff;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 600;
+            color: #2e7d32;
+            margin-bottom: 40px;
+        }
+
+        .realtime-card {
+            background-color: #e8f5e9;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s ease;
+        }
+
+        .realtime-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .progress {
+            height: 14px;
+            background-color: #c8e6c9;
+            border-radius: 8px;
+        }
+
+        .progress-bar {
+            background-color: #2e7d32;
+        }
+
+        /* Image Section */
+        .image-gallery {
+            padding: 60px 20px;
+            background-color: #f4fdf4;
+        }
+
+        .gallery-img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #e0f2f1;
+            color: #2d2d2d;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        .footer a {
+            color: #2e7d32;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">🌿 PlantHealthLeaf Disease Classifier </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/upload">Upload</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="content">
+            <h1>Real-Time Plant Disease Detection</h1>
+            <p>Empowering farmers with AI-powered tools to detect, monitor, and prevent plant diseases in real-time.</p>
+        </div>
+    </section>
+
+    <!-- Real-Time Data Section -->
+    <section class="realtime-section">
+        <h2 class="section-title">Live Disease Monitoring</h2>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="realtime-card">
+                        <h5>Plant 1: Tomato</h5>
+                        <p>Disease Severity</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="realtime-card">
+                        <h5>Plant 2: Potato</h5>
+                        <p>Disease Severity</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 45%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="realtime-card">
+                        <h5>Plant 3: Grape</h5>
+                        <p>Disease Severity</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Section -->
+    <section class="image-gallery">
+        <h2 class="section-title">Disease Sample Images</h2>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1605027990122-c9ec3de3a152" alt="Tomato Leaf Disease"
+                        class="gallery-img">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1582284540029-2f41e2104685" alt="Potato Leaf Disease"
+                        class="gallery-img">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1588768511223-2fe04b8b3f15" alt="Grape Leaf Disease"
+                        class="gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 PlantHealth AI. All rights reserved. | <a href="#">Privacy Policy</a></p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
